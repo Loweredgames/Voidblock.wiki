@@ -4,7 +4,7 @@
 | 1.21.4 |🚫 Unavailable|🚫 Unavailable|🚫 Unavailable|
 | 1.21.2 - 1.21.3 |🚫 Unavailable|🚫 Unavailable|🚫 Unavailable|
 | 1.21 - 1.21.1 |🚫 Unavailable|🚫 Unavailable|🚫 Unavailable|
-| 1.20.5 - 1.20.6 LTS |✅ Current - ❄️ Long-term support |❄️ Long-term support|❄️ Long-term support|
+| 1.20.5 - 1.20.6 LTS |✅ Current - ❄️ Long-term support |✅ Current - ❄️ Long-term support|✅ Current - ❄️ Long-term support|
 | 1.20.2 - 1.20.3 - 1.20.4 |⚠️ Deprecated|🚫 Unavailable|🚫 Unavailable|
 | 1.20 - 1.20.1 |⚠️ Deprecated|🚫 Unavailable|🚫 Unavailable|
 | 1.19.X |⚠️ Deprecated|🚫 Unavailable|🚫 Unavailable|
