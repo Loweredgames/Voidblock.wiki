@@ -1,4 +1,4 @@
-*Last updated: 26.07.2025*
+*Last updated: 26.07.2025 - 14:09*
 | Minecraft Versions | Normal | Portable Version | Modloads: (only Portable Version/Mod Version) Fabric, Quilt, Neoforge, Forge |
 | :------: | :-------: | :-------: | :-------: |
 | 1.21.6/1.21.7/1.21.8 |✅ Current|✅ Current|✅ Current|
