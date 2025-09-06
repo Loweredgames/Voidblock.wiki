@@ -1,1 +1,1 @@
-Welcome to the Skyblock-Classic-Edition wiki!
+https://moddedmc.wiki/it/project/voidblock-portable/latest
